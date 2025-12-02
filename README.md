@@ -12,17 +12,17 @@ Passionate about: Data cleaning, analytics, visualization, and turning raw data 
 
 🧹 Data Cleaning | 🔍 Exploratory Data Analysis (EDA)
 
-💻 Tech Stack
+# 💻 Tech Stack
 
-Languages:
+# Languages:
 
 🐍 Python | 🗄️ SQL
 
-Tools & Technologies:
+# Tools & Technologies:
 
 📊 Looker Studio | 📈 Power BI| 📁 Excel
 
-🚀 Featured Projects:
+# 🚀 Featured Projects:
 
 🌾 Agricultural Analysis
 
@@ -40,7 +40,7 @@ A multi-phase ecommerce project involving web scraping, structured data cleaning
 📁 Repo: [Ecommerce Project](https://github.com/nyiko99/Ecommerce_Project)
 
 
-📬 Contact Me
+# 📬 Contact Me
 
 📧 Email: nyikoelsie99@email.com
 
