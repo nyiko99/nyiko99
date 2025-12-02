@@ -9,6 +9,7 @@ Growing my knowledge in: Python, SQL and DAX
 Aspiring: Data Analyst / Data Engineer
 
 Passionate about: Data cleaning, analytics, visualization, and turning raw data into meaningful insights.
+
 🧹 Data Cleaning | 🔍 Exploratory Data Analysis (EDA)
 
 💻 Tech Stack
