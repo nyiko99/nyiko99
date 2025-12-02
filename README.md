@@ -1,16 +1,44 @@
 ## Hi there 👋
 
-<!--
-**nyiko99/nyiko99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi there 👋, I’m Nyiko Sibuyi
 
-Here are some ideas to get you started:
+Junior Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Growing my knowledge in: Python, SQL and DAX
+
+Aspiring: Data Analyst / Data Engineer
+
+Passionate about: Data cleaning, analytics, visualization, and turning raw data into meaningful insights. 🧹 Data Cleaning | 🔍 Exploratory Data Analysis (EDA)
+
+💻 Tech Stack
+
+Languages:
+
+🐍 Python | 🗄️ SQL
+
+Tools & Technologies:
+
+📊 Looker Studio | 📈 Power BI| 📁 Excel
+
+🚀 Featured Projects:
+
+🌾 Agricultural Analysis
+
+Analyzed multi-year agricultural data to identify factors impacting crop yields and profitability. Built predictive models and visualized trends to uncover insights.
+📁 Repo: nyiko99/Agricultural-analysis
+
+💳 Loan Application Analysis
+
+An end-to-end analysis of loan application data involving data cleaning, exploration, pattern detection, and modeling to understand drivers of loan approval.
+📁 Repo: nyiko99/Loan_Application_Analysis
+
+🛒 Ecommerce Web Scraping Project
+
+A multi-phase ecommerce project involving web scraping, structured data cleaning, exploratory analysis, and insights on pricing and product trends.
+📁 Repo: nyiko99/Ecommerce_Project
+
+📬 Contact Me
+
+📧 Email: nyikoelsie99@email.com
+
+🔗 LinkedIn: https://www.linkedin.com/feed/
