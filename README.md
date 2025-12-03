@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Hi there 👋, I’m Nyiko Sibuyi
+ I’m Nyiko Sibuyi
 
 Junior Data Analyst
 
